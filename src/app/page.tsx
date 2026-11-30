@@ -122,7 +122,7 @@ export default async function Home() {
       <footer className="yd-site-footer">
         <div className="yd-shell yd-footer-inner">
           <div className="yd-footer-top"><p className="yd-kicker">Desde San Juan, Argentina.</p><a className="yd-footer-toplink" href="#contenido">Volver arriba <span aria-hidden="true">↑</span></a></div>
-          <div className="yd-footer-brand"><p className="yd-footer-wordmark" aria-label="YuyoDev"><span aria-hidden="true">Yuyo</span><span aria-hidden="true">Dev</span></p></div>
+          <div className="yd-footer-brand"><p className="yd-footer-wordmark"><span>Yuyo</span><span>Dev</span></p></div>
           <p className="yd-footer-phrase">Las buenas ideas también echan raíces.</p>
           <div className="yd-footer-links">
             <nav aria-label="Navegación del pie de página"><h2>Explorá</h2><a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
